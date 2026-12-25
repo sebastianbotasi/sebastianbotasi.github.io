@@ -1,29 +1,35 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/1_6hjx4maskfc.js"
+2:"/_next/static/chunks/2e1q0y-f22ehd.js"
 3:I[3374,["$2"],"Header"]
 4:I[22016,["$2"],""]
 5:I[14391,["$2"],"CopyrightYear"]
-9:I[39756,["$2"],"default"]
-a:I[37457,["$2"],"default"]
-e:I[97367,["$2"],"OutletBoundary"]
-f:"$Sreact.suspense"
-12:"ViewportBoundary"
-13:I[97367,["$2"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$2"],"$14"]
-16:I[27201,["$2"],"IconMark"]
-:HL["/_next/static/chunks/35dtjl6j162ps.css","style"]
-7:X
-c:X
-c:C
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[null,null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$7"}}]]
-8:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$7"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/35dtjl6j162ps.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1_6hjx4maskfc.js","async":true}]],["$","html",null,{"lang":"es-AR","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(() => {\n  let theme;\n  try { theme = localStorage.getItem('portfolio-theme'); } catch {}\n  if (theme !== 'light' && theme !== 'dark') {\n    theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';\n  }\n  document.documentElement.dataset.theme = theme;\n})();\n"}}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#contenido","children":"Ir al contenido principal"}],["$","$L3",null,{"locale":"es","home":"/es/","navigation":[{"href":"/es/","label":"Inicio"},{"href":"/es/proyectos/","label":"Proyectos"},{"href":"/es/charlas/","label":"Charlas"},{"href":"/es/podcast/","label":"Podcast"},{"href":"/es/sobre-mi/","label":"Sobre mí"}],"language":{"locale":"en","equivalents":{"/es":"/en/","/es/proyectos":"/en/projects/","/es/podcast":"/en/podcast/","/es/charlas":"/en/talks/","/es/sobre-mi":"/en/about/","/es/proyectos/ux-people":"/en/projects/ux-people/","/es/proyectos/loyalty":"/en/projects/loyalty/","/es/proyectos/ux-learning-culture":"/en/projects/ux-learning-culture/","/es/proyectos/copy-manager":"/en/projects/copy-manager/","/es/proyectos/eva-research":"/en/projects/eva-research/","/es/charlas/influir-sin-pedir-permiso":"/en/talks/influir-sin-pedir-permiso/","/es/podcast/episodio-03":"/en/podcast/episode-03/","/es/podcast/episodio-04":"/en/podcast/episode-04/","/es/podcast/episodio-05":"/en/podcast/episode-05/"},"originals":[],"label":"Cambiar a inglés","root":"/en/","rootLabel":"Ir al inicio en inglés"},"labels":{"siteDescription":"Diseño, producto y tecnología.","localTime":"Hora local de Argentina","navigationLabel":"Navegación principal","openMenu":"Abrir menú","closeMenu":"Cerrar menú","lightTheme":"Activar tema claro","darkTheme":"Activar tema oscuro"}}],["$","main",null,{"id":"contenido","tabIndex":-1,"className":"site-main","children":[["$","h1",null,{"children":"Página no encontrada"}],["$","$L4",null,{"href":"/","children":"Volver al inicio"}]]}],["$","footer",null,{"className":"site-footer","children":[["$","span",null,{"children":["© ",["$","$L5",null,{"initial":"2026"}]," ","Sebastián González Botasi"]}],["$","span",null,{"children":"Diseñado y desarrollado en Argentina."}],["$","div",null,{"children":[["$","a","mailto:sebastian.g.botasi@gmail.com",{"href":"mailto:sebastian.g.botasi@gmail.com","children":["Email"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","a","https://www.instagram.com/el.bota.ok/",{"href":"https://www.instagram.com/el.bota.ok/","children":["Instagram"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]]}]]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Página no encontrada"}],["$","meta","1",{"name":"robots","content":"noindex"}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.22wlzwuuu1uc_.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$7"}},"u":"$@18","b":"A8gkBR4SamJvx3qlPO1ju"}
-10:null
-7:300
-18:true
-7:C
-b:"$undefined"
-6:"$undefined"
-17:"$undefined"
-11:"$undefined"
+:HL["/_next/static/chunks/2_y4c6pzemx6y.css","style"]
+9:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$Lf","p":"$@10","v":null,"s":"$9"}}]]
+a:[["children",{"s":"/_not-found","h":96,"d":{"r":"$Lb","p":"$@c","v":"$d","s":"$9"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2_y4c6pzemx6y.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2e1q0y-f22ehd.js","async":true}]],["$","html",null,{"lang":"es-AR","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n(() => {\n  let theme;\n  try { theme = localStorage.getItem('portfolio-theme'); } catch {}\n  if (theme !== 'light' && theme !== 'dark') {\n    theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';\n  }\n  document.documentElement.dataset.theme = theme;\n})();\n"}}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#contenido","children":"Ir al contenido principal"}],["$","$L3",null,{"locale":"es","home":"/es/","navigation":[{"href":"/es/","label":"Inicio"},{"href":"/es/proyectos/","label":"Proyectos"},{"href":"/es/charlas/","label":"Charlas"},{"href":"/es/podcast/","label":"Podcast"},{"href":"/es/sobre-mi/","label":"Sobre mí"}],"language":{"locale":"en","equivalents":{"/es":"/en/","/es/proyectos":"/en/projects/","/es/podcast":"/en/podcast/","/es/charlas":"/en/talks/","/es/sobre-mi":"/en/about/","/es/proyectos/ux-people":"/en/projects/ux-people/","/es/proyectos/loyalty":"/en/projects/loyalty/","/es/proyectos/ux-learning-culture":"/en/projects/ux-learning-culture/","/es/proyectos/copy-manager":"/en/projects/copy-manager/","/es/proyectos/eva-research":"/en/projects/eva-research/","/es/charlas/influir-sin-pedir-permiso":"/en/talks/influir-sin-pedir-permiso/","/es/charlas/ser-o-no-ser-ux-researcher":"/en/talks/ser-o-no-ser-ux-researcher/","/es/charlas/el-impacto-de-design-ops":"/en/talks/el-impacto-de-design-ops/","/es/charlas/bocetando-mi-primer-repo-de-insights":"/en/talks/bocetando-mi-primer-repo-de-insights/","/es/charlas/de-byte-a-insights":"/en/talks/de-byte-a-insights/","/es/charlas/researchops-de-la-operativa-a-la-estrategia":"/en/talks/researchops-de-la-operativa-a-la-estrategia/","/es/charlas/covid-19-has-changed-your-users":"/en/talks/covid-19-has-changed-your-users/","/es/podcast/episodio-01":"/en/podcast/episode-01/","/es/podcast/episodio-02":"/en/podcast/episode-02/","/es/podcast/episodio-03":"/en/podcast/episode-03/","/es/podcast/episodio-04":"/en/podcast/episode-04/","/es/podcast/episodio-05":"/en/podcast/episode-05/"},"originals":[],"label":"Cambiar a inglés","root":"/en/","rootLabel":"Ir al inicio en inglés"},"labels":{"siteDescription":"Diseño, producto y tecnología.","localTime":"Hora local de Argentina","navigationLabel":"Navegación principal","openMenu":"Abrir menú","closeMenu":"Cerrar menú","lightTheme":"Activar tema claro","darkTheme":"Activar tema oscuro"}}],["$","main",null,{"id":"contenido","tabIndex":-1,"className":"site-main","children":[["$","h1",null,{"children":"Página no encontrada"}],["$","$L4",null,{"href":"/","children":"Volver al inicio"}]]}],["$","footer",null,{"className":"site-footer","children":[["$","strong",null,{"children":["Sebastián Botasi",["$","span",null,{"className":"dot","children":"."}]]}],["$","span",null,{"children":["© ",["$","$L5",null,{"initial":"2026"}]," ","Sebastián González Botasi"]}],["$","span",null,{"children":"Diseñado y desarrollado en Argentina."}],["$","div",null,{"children":[["$","a","mailto:sebastian.g.botasi@gmail.com",{"href":"mailto:sebastian.g.botasi@gmail.com","children":["Email"," ",["$","span",null,{"aria-hidden":"true","children":["$","svg",null,{"aria-hidden":"true","focusable":"false","className":"ui-icon","viewBox":"0 0 24 24","width":"1em","height":"1em","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","fill":"none","children":["$","path",null,{"d":"M5 19 19 5M6 5h13v13"}]}]}]]}],["$","a","https://www.instagram.com/el.bota.ok/",{"href":"https://www.instagram.com/el.bota.ok/","children":["Instagram"," ",["$","span",null,{"aria-hidden":"true","children":["$","svg",null,{"aria-hidden":"true","focusable":"false","className":"ui-icon","viewBox":"0 0 24 24","width":"1em","height":"1em","stroke":"currentColor","strokeWidth":"2","strokeLinecap":"round","strokeLinejoin":"round","fill":"none","children":"$L6"}]}]]}]]}],"$L7"]}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":"$L11","p":"$@12","v":null,"s":"$9"}},"u":"$@13","b":"_bVZiD3M1r40ts0hJ7Zhm"}
+14:I[38490,["$2"],"BackToTop"]
+15:I[39756,["$2"],"default"]
+16:I[37457,["$2"],"default"]
+17:I[97367,["$2"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:I[27201,["$2"],"IconMark"]
+6:["$","path",null,{"d":"M5 19 19 5M6 5h13v13"}]
+7:["$","$L14",null,{"label":"Volver arriba"}]
+b:["$","$1","c",{"children":[null,["$","$L15",null,{"parallelRouterKey":"children","template":["$","$L16",null,{}]}]]}]
+f:["$","$1","c",{"children":[null,null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}]
+11:["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Página no encontrada"}],["$","meta","1",{"name":"robots","content":"noindex"}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.22wlzwuuu1uc_.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1e","3",{}]]}]}],null]}],null]}]
+19:null
+13:true
+9:300
+9:C
+c:"$undefined"
+12:"$undefined"
+10:"$undefined"
+8:"$undefined"
